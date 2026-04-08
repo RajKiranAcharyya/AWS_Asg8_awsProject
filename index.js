@@ -1,10 +1,11 @@
-const express = require('express')
-const app = express()
+const express = require('express');
+const app = express();
 
-app.get('/', function (req, res) {
-  res.send('Hello mckv')
-})
+app.get('/', (req, res) => {
+    res.send('Hello mckv');
+});
 
-app.listen(4000, '0.0.0.0', ()=>{
-    console.log("Started server on all interfaces");
-})
+// Listen on all IPv4 addresses
+app.listen(4000, '0.0.0.0', () => {
+    console.log("Server started on all interfaces");
+});
